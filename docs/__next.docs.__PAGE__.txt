@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0v_g7bkgth82j.js"
+3:I[9616,["$2"],"SiteHeader"]
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+7:I[22016,["$2"],""]
+e:"/_next/static/chunks/13zg6ez8u6h8h.js"
+f:I[80260,["$2","$e"],"DocsExplorer"]
+10:I[97367,["$4"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:I[27201,["$4"],"IconMark"]
+:HL["/_next/static/chunks/12mld9l17453v.css","style"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","header",null,{"className":"page-wrap page-hero","children":[["$","p",null,{"className":"eyebrow","children":"Percale 1.0.0"}],["$","h1",null,{"children":"Documentation"}],["$","p",null,{"className":"lede","children":"Setup, theme settings, the full sections library, templates, and answers to common merchant questions. Search covers every section on this page."}]]}],["$","$Lf",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/13zg6ez8u6h8h.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+a:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/12mld9l17453v.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0v_g7bkgth82j.js","async":true}]],["$","html",null,{"lang":"en","className":"dt2Pva_variable _0bjUvq_variable _2Nw1lG_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#content","children":"Skip to content"}],["$","$L3",null,{}],["$","div",null,{"className":"site-main","id":"content","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"page-wrap not-found","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"This page is not in the archive."}],["$","p",null,{"className":"lede","children":"The address may have changed. Return home, or open the documentation."}],["$","div",null,{"className":"cta-row","children":[["$","$L7",null,{"className":"button","href":"/","children":"Home"}],["$","$L7",null,{"className":"button secondary","href":"/docs","children":"Documentation"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"footer-inner","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-brand","children":"Percale"}],["$","p",null,{"className":"footer-meta","children":["A quiet-luxury Shopify theme by ","Stylezwin Studio",". Version ","1.0.0","."]}]]}],["$","div",null,{"className":"footer-links","children":[["$","$L7",null,{"href":"/docs","children":"Documentation"}],["$","$L7",null,{"href":"/support","children":"Support"}],["$","$L7",null,{"href":"/changelog","children":"Changelog"}],["$","a",null,{"href":"mailto:support@stylezwin.com","children":"support@stylezwin.com"}]]}],["$","p",null,{"className":"footer-copyright","children":"© 2026 Stylezwin Studio. All rights reserved."}]]}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Percale Documentation\",\"url\":\"https://percale.stylezwin.com\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Stylezwin Studio\",\"email\":\"support@stylezwin.com\"}}"}}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Documentation | Percale"}],["$","meta","1",{"name":"description","content":"Merchant documentation for the Percale Shopify theme: getting started, theme settings, all 25 sections, templates, performance, and FAQ."}],["$","meta","2",{"name":"application-name","content":"Percale Documentation"}],["$","meta","3",{"name":"author","content":"Stylezwin Studio"}],["$","meta","4",{"name":"keywords","content":"Percale,Shopify theme,Stylezwin Studio,Online Store 2.0,theme documentation"}],["$","meta","5",{"name":"robots","content":"index, follow"}],["$","link","6",{"rel":"canonical","href":"https://percale.stylezwin.com/docs/"}],["$","meta","7",{"property":"og:title","content":"Percale Documentation"}],["$","meta","8",{"property":"og:description","content":"Install, customize, and troubleshoot the Percale Shopify theme."}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Percale — Documentation & Support"}],["$","meta","11",{"name":"twitter:description","content":"Official documentation and support for Percale, a quiet-luxury editorial Shopify Online Store 2.0 theme by Stylezwin Studio."}],["$","link","12",{"rel":"icon","href":"/icon.png?icon.04c8kyh2j6-80.png","sizes":"512x512","type":"image/png"}],["$","link","13",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.04c8kyh2j6-80.png","sizes":"512x512","type":"image/png"}],["$","$L18","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"u":"$@1a","b":"eeOI5zzdbuZSmgN98AJVP"}
+12:null
+9:300
+1a:true
+9:C
+b:"$undefined"
+8:"$undefined"
+19:"$undefined"
+13:"$undefined"

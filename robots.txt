@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://percale.stylezwin.com/sitemap.xml

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page not found | Percale</title>
+  <script>
+    (function () {
+      var path = location.pathname || "/";
+      var root = path === "/percale-docs" || path.indexOf("/percale-docs/") === 0 ? "/percale-docs/" : "/";
+      window.PERCALE_ROOT = root;
+      document.write('<link rel="icon" href="' + root + 'percale-favicon.png" />');
+      document.write('<link rel="stylesheet" href="' + root + '_next/static/chunks/12mld9l17453v.css" />');
+    })();
+  </script>
+  <style>
+    body { margin: 0; background: #f7f5f0; color: #181818; font-family: Inter, "Helvetica Neue", sans-serif; }
+    main { width: min(720px, calc(100% - 40px)); margin: 0 auto; padding: 72px 0; }
+    h1 { font-family: "Cormorant Garamond", "Times New Roman", serif; font-weight: 500; font-size: clamp(2.4rem, 6vw, 4rem); }
+    a { color: inherit; }
+    .button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border: 1px solid #181818; background: #181818; color: #f7f5f0; text-decoration: none; margin-right: 12px; }
+    .secondary { background: transparent; color: #181818; }
+    footer { margin-top: 48px; color: #5e5a54; }
+  </style>
+</head>
+<body>
+  <main>
+    <p>404</p>
+    <h1>This page is not in the archive.</h1>
+    <p>The address may have changed. Return home, or open the documentation.</p>
+    <p>
+      <a class="button" id="home-link" href="./">Home</a>
+      <a class="button secondary" id="docs-link" href="./docs/">Documentation</a>
+    </p>
+    <footer>© 2026 Stylezwin Studio. All rights reserved.</footer>
+  </main>
+  <script>
+    (function () {
+      var root = window.PERCALE_ROOT || "/";
+      document.getElementById("home-link").setAttribute("href", root);
+      document.getElementById("docs-link").setAttribute("href", root + "docs/");
+    })();
+  </script>
+</body>
+</html>
